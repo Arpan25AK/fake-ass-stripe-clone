@@ -1,0 +1,124 @@
+.header{
+    color: black;
+    background: linear-gradient(90deg, #f7f7f7 0%, #f4f1f1 50%, #f6f7f6 100%);
+    display: flex;
+    gap : 30px;
+    padding : 10px;
+    border-radius: 12px;
+    box-shadow: 0 4px 15px rgba(6, 208, 40, 0.05);
+    justify-content: space-between;
+    align-items: center;
+    border-bottom: 1px solid #f0f0ff;
+
+    
+
+
+}
+
+.others{
+    color : black;
+    display: flex;
+    justify-content: space-between;
+    gap : 15px;
+    display: flex;
+
+}
+.content {
+    position: relative;
+    z-index: 1;
+    padding: 20px;
+}
+
+button{
+    padding: 10px;
+    border: #013812;
+    border-radius: 30px;
+    color: black;
+    background-color: grey;
+}
+
+body {
+    position: relative;
+    min-height: 100vh;
+    background: #ffffff;
+    overflow-x: hidden;
+  }
+  
+  .stripe-bg {
+    position: fixed;
+    top: 0;
+    right: 0;
+    width: 60%;
+    height: 100vh;
+    z-index: 0;
+    pointer-events: none;
+  }
+  
+  .stripe-bg::before,
+  .stripe-bg::after {
+    content: '';
+    position: absolute;
+    border-radius: 50%;
+  }
+  
+  /* orange blob - top right */
+  .stripe-bg::before {
+    width: 700px;
+    height: 700px;
+    top: -200px;
+    right: -150px;
+    background: radial-gradient(ellipse at center,
+      #ff9a3c 0%,
+      #f7692a 30%,
+      transparent 70%
+    );
+    filter: blur(10px);
+    opacity: 0.9;
+  }
+  
+  /* purple/pink blob - lower */
+  .stripe-bg::after {
+    width: 600px;
+    height: 600px;
+    top: 100px;
+    right: -50px;
+    background: radial-gradient(ellipse at center,
+      #c084fc 0%,
+      #e879a0 35%,
+      #f472b6 55%,
+      transparent 75%
+    );
+    filter: blur(10px);
+    opacity: 0.5;
+  }
+
+  .logo-style{
+    color: inherit;
+    text-decoration: none;
+    font-size: 35px;
+    font-family: 'Trebuchet MS', 'Lucida Sans Unicode', 'Lucida Grande', 'Lucida Sans', Arial, sans-serif;
+  }
+
+.hero-text{
+    font-size: 30px;
+    color :black;
+    max-width: 520px;
+    font-family: monospace;
+    line-height: 1.1;
+}
+
+.content-push{
+    display: flex;
+    flex-direction: column;
+    align-items: flex-start;
+    gap: 30px;
+    margin: 100;
+    padding-left: 10px;
+}
+
+.content-header{
+    
+    margin: 0;
+    color : black;
+    margin-top: 100px;
+}
